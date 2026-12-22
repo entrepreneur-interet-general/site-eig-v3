@@ -9,33 +9,33 @@ hero:
     en résidence dans l’État
 intro:
   title: Rapprocher la décision de l’action
-  desc: Une nouvelle génération d’Entrepreneur·e·s d’intérêt général (EIG) pour traduire les ambitions des politiques publiques en résultats concrets et durables.
+  desc: Une nouvelle génération d’Entrepreneur·e·s d’intérêt général (EIG) pour traduire les ambitions des politiques publiques en résultats concrets.
 defis:
-  sub: Transformer l’action publique de l’intérieur
-  desc: Aux côtés des directions métier, les EIG imaginent de nouvelles réponses aux besoins des publics et des équipes de terrain, en éprouvent la valeur et organisent leur passage à l’échelle.
+  sub: Transformer l’action publique
+  desc: Les EIG imaginent de nouvelles réponses aux besoins des publics et des équipes de terrain, en éprouvent la valeur et organisent leur changement d’échelle.
 talents:
   sub: Les entrepreneur·e·s
   desc: Les EIG mettent leur expérience entrepreneuriale et exécutive, forgée notamment dans l’écosystème des startups, au service de transformations publiques à fort enjeu.
   list:
     - Charlotte Fanneau
+    - Sylvain Zimmer
     - Julien Honnart
-    - Clara Dumont
 agents:
   sub: Les sponsors
-  desc: Au sein de leur administration, les sponsors facilitent les arbitrages, fédèrent les parties prenantes et garantissent les marges de manœuvre nécessaires à l’action.
+  desc: Au sein des administrations partenaires, les sponsors facilitent les arbitrages, fédèrent les parties prenantes et garantissent les marges de manœuvre nécessaires à l’action.
   list:
     - Marielle Chrisment
     - "Adnène Trojette "
 join:
   image: img/eig-6-ceremonie-photo-promo.jpg
-  sub: Cérémonie de clôture de la 6e promotion
-  title: Découvrez les pitchs d’entrepreneur·e·s
+  sub: Découvrez les pitchs d’entrepreneur·e·s
+  title: Regards sur l’entrepreneuriat public
   btn:
     title: Regarder la vidéo
     url: https://www.dailymotion.com/video/x8mglor
     external: true
 medias:
-  desc: Retrouvez les articles, tribunes et entretiens sur le programme EIG
+  desc: Retrouvez les articles, tribunes et entretiens sur le programme EIG.
   tiles:
     - title: L’État recentre son programme EIG sur les politiques prioritaires
       image: https://acteurspublics.fr/media/cache/default_news_big/upload/media/default/0001/24/145fef1d59c0562152ea3842165dfdd2b1e53417.jpeg
@@ -51,7 +51,4 @@ medias:
     - title: Ils ont quitté le secteur de la tech pour entreprendre dans le public
       link: https://start.lesechos.fr/travailler-mieux/metiers-reconversion/salaries-dans-la-tech-ils-ont-quitte-le-prive-pour-innover-dans-le-secteur-public-1352864
       image: https://media.lesechos.com/api/v1/images/view/615ec5698fe56f056b63bbb4/1280x720-webp/07070420995-web-tete.webp
-    - link: https://www.forbes.fr/entrepreneurs/entrepreneurs-dinteret-general-comment-entreprendre-pour-ameliorer-le-service-public/
-      title: "EIG : comment entreprendre pour améliorer le service public ?"
-      image: https://www.forbes.fr/wp-content/uploads/2021/03/place-de-la-republique-marianne.jpg
 ---
