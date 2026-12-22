@@ -12,7 +12,7 @@ agents:
     - Christophe Cuq
     - TEST - Adeline Celier
 ---
-*Pour toute demande d’entretien ou d’information, nous vous invitons à [contacter le service presse](https://www.numerique.gouv.fr/espace-presse/contact-presse/) de la Direction interministérielle du numérique.*
+*Pour toute demande d’entretien ou d’information, nous vous invitons à contacter le [service presse de la Direction interministérielle de la transformation et des services publics](mailto:presse.ditp@modernisation.gouv.fr).*
 
 ## Le programme EIG
 
