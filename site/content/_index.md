@@ -29,7 +29,7 @@ agents:
 join:
   image: img/eig-6-ceremonie-photo-promo.jpg
   sub: Découvrez les pitchs d’entrepreneur·e·s
-  title: Regards sur l’entrepreneuriat public
+  title: Regards sur l’innovation publique
   btn:
     title: Regarder la vidéo
     url: https://www.dailymotion.com/video/x8mglor
