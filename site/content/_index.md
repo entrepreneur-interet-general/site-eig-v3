@@ -8,30 +8,21 @@ hero:
     Des entrepreneur·e·s
     en résidence dans l’État
 intro:
-  desc: >+
-    Une nouvelle génération d’Entrepreneur·e·s d’intérêt général (EIG) pour
-    faire émerger, déployer et porter à maturité des services et des plateformes
-    au cœur des politiques publiques.
-
-  title: À la croisée de l’État et de l’entrepreneuriat
+  title: Rapprocher la décision de l’action
+  desc: Une nouvelle génération d’Entrepreneur·e·s d’intérêt général (EIG) pour traduire les ambitions des politiques publiques en résultats concrets et durables.
 defis:
-  sub: Améliorer l’action publique
-  desc: Les EIG accompagnent les administrations partenaires pour concevoir des
-    services numériques utiles, les faire passer à l’échelle et installer
-    durablement une organisation orientée produit.
+  sub: Transformer l’action publique de l’intérieur
+  desc: Aux côtés des directions métier, les EIG imaginent de nouvelles réponses aux besoins des publics et des équipes de terrain, en éprouvent la valeur et organisent leur passage à l’échelle.
 talents:
   sub: Les entrepreneur·e·s
-  desc: Issu·e·s de l’écosystème des startups, les EIG mettent leur expérience au
-    service de produits numériques à fort enjeu pour l’action publique.
+  desc: Les EIG mettent leur expérience entrepreneuriale et exécutive, forgée notamment dans l’écosystème des startups, au service de transformations publiques à fort enjeu.
   list:
     - Charlotte Fanneau
     - Julien Honnart
     - Clara Dumont
 agents:
   sub: Les sponsors
-  desc: Occupant des fonctions de haut niveau, les sponsors orientent les
-    décisions clés, lèvent les freins et garantissent un cadre favorable au
-    développement du produit.
+  desc: Au sein de leur administration, les sponsors facilitent les arbitrages, fédèrent les parties prenantes et garantissent les marges de manœuvre nécessaires à l’action.
   list:
     - Marielle Chrisment
     - "Adnène Trojette "
