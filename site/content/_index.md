@@ -17,15 +17,18 @@ talents:
   sub: Les entrepreneur·e·s
   desc: Les EIG mettent leur expérience entrepreneuriale et exécutive, forgée notamment dans l’écosystème des startups, au service de transformations publiques à fort enjeu.
   list:
+    - Astrid Tarteret
     - Charlotte Fanneau
-    - Sylvain Zimmer
     - Julien Honnart
+    - Sylvain Zimmer
 agents:
   sub: Les sponsors
   desc: Au sein des administrations partenaires, les sponsors facilitent les arbitrages, fédèrent les parties prenantes et garantissent les marges de manœuvre nécessaires à l’action.
   list:
-    - Marielle Chrisment
     - "Adnène Trojette "
+    - Cécile Lambert
+    - Fabrice Bélorgey
+    - Marielle Chrisment
 join:
   image: img/eig-6-ceremonie-photo-promo.jpg
   sub: Découvrez les pitchs d’entrepreneur·e·s
