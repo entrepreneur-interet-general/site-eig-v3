@@ -41,14 +41,14 @@
     </div>
     <div class="fr-grid-row fr-grid-row--gutters fr-grid-row--center fr-mb-10v">
       {{ $defis := slice
+        (.Site.GetPage "/defis/référentiel-national-des-bâtiments")
         (.Site.GetPage "/defis/réfugiés-info")
         (.Site.GetPage "/defis/santé-psy-étudiant")
         (.Site.GetPage "/defis/transports-sanitaires")
-
       }}
       {{ range $defis }}
         {{ if . }}
-        <div class="fr-col-12 fr-col-sm-6 fr-col-md-4 fr-col-xl-3">
+        <div class="fr-col-12 fr-col-sm-6 fr-col-lg-3">
           {{ .Render "li" }}
         </div>
         {{ end }}
@@ -75,13 +75,14 @@
     </div>
     <div class="fr-grid-row fr-grid-row--gutters fr-grid-row--center fr-mb-10v">
       {{ $personnes := slice
+        (.Site.GetPage "/personnes/astrid-tarteret")
         (.Site.GetPage "/personnes/charlotte-fanneau")
-        (.Site.GetPage "/personnes/sylvain-zimmer")
         (.Site.GetPage "/personnes/julien-honnart")
+        (.Site.GetPage "/personnes/sylvain-zimmer")
       }}
       {{ range $personnes }}
         {{ if . }}
-        <div class="fr-col-12 fr-col-sm-6 fr-col-md-4 fr-col-xl-3">
+        <div class="fr-col-12 fr-col-sm-6 fr-col-lg-3">
           {{ .Render "li" }}
         </div>
         {{ end }}
@@ -107,25 +108,31 @@
         </div>
       </div>
     </div>
-    <div class="fr-grid-row fr-grid-row--gutters">
-      {{ range $personnes }}
-      <div class="fr-col-12 fr-col-md-6">
-        <div class="fr-grid-row fr-grid-row--gutters fr-grid-row--middle c-section__agent fr-enlarge-link">
-          <div class="fr-col-12 fr-col-lg-4">
-            <div class="c-rounded">
-              <img src="/{{ .Params.image }}" alt="">
+    <div class="fr-grid-row fr-grid-row--gutters fr-grid-row--center">
+      {{ $sponsors := slice
+        (.Site.GetPage "/personnes/adnène-trojette")
+        (.Site.GetPage "/personnes/cécile-lambert")
+        (.Site.GetPage "/personnes/fabrice-bélorgey")
+        (.Site.GetPage "/personnes/marielle-chrisment")
+      }}
+      {{ range $sponsors }}
+        {{ if . }}
+        <div class="fr-col-12 fr-col-sm-6 fr-col-lg-3">
+          <div class="fr-card fr-enlarge-link fr-card--member">
+            <div class="fr-card__body">
+              <h4 class="fr-card__title">
+                <a href="{{ .RelPermalink }}" class="fr-card__link">{{ .Title }}</a>
+              </h4>
+              {{ with .Params.defis }}
+              <p class="fr-card__detail">{{ delimit . ", " }}</p>
+              {{ end }}
             </div>
-          </div>
-          <div class="fr-col-12 fr-col-lg-8">
-            <p class="fr-tag">{{ .Params.defi }}</p>
-            <p class="fr-mt-3v fr-mb-4v">{{ replace .Params.desc "\n" "<br />" | safeHTML }}</p>
-            <div class="c-section__agent-info">
-              <p class="fr-text--lg fr-mb-0"><a href="{{ .RelPermalink }}">{{ .Title }}</a>,</p>
-              <p>{{ .Params.job }}</p>
+            <div class="fr-card__img">
+              <img src="/{{ .Params.image }}" class="fr-responsive-img" alt="">
             </div>
           </div>
         </div>
-      </div>
+        {{ end }}
       {{ end }}
     </div>
     <div class="c-section__btn fr-mt-8v">
