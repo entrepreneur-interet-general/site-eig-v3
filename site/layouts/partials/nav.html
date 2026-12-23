@@ -93,7 +93,7 @@
               <ul class="fr-menu__list">
                 {{ range .Children }}
                 <li>
-                  <a class="fr-nav__link" href="{{ .URL }}" target="_self">{{ .Name }}</a>
+                  <a class="fr-nav__link" href="{{ replaceRE "^/?defispromo([1-7]|3-dig)/?$" "/defis?promo=$1" .URL }}" target="_self">{{ .Name }}</a>
                 </li>
                 {{ end }}
               </ul>
