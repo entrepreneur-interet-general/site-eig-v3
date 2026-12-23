@@ -25,45 +25,110 @@ removePathAccents = true
 
 [menu]
   [[menu.nav]]
-    name = "Programme"
+    name = "Le programme"
     url = "/programme"
     identifier = "program"
     weight = 1
+
   [[menu.nav]]
-    name = "Défis"
+    name = "L’ambition et la démarche"
+    url = "/programme"
+    parent = "program"
+    weight = 1
+
+  [[menu.nav]]
+    name = "Pour les administrations"
+    url = "/participer/administrations/"
+    parent = "program"
+    weight = 2
+
+  [[menu.nav]]
+    name = "Pour les candidat·e·s"
+    url = "/participer/candidats/"
+    parent = "program"
+    weight = 3
+
+  [[menu.nav]]
+    name = "Les projets accompagnés"
     url = "/defis"
     identifier = "impact"
     weight = 2
+
   [[menu.nav]]
-    name = "Participant·e·s"
+    name = "Tous les projets"
+    url = "/defis"
+    parent = "impact"
+    weight = 1
+
+  [[menu.nav]]
+    name = "7e promotion (depuis 2024)"
+    url = "/defis?promo=7"
+    parent = "impact"
+    weight = 2
+
+  [[menu.nav]]
+    name = "6e promotion (2022–2023)"
+    url = "/defis?promo=6"
+    parent = "impact"
+    weight = 3
+
+  [[menu.nav]]
+    name = "5e promotion (2021–2022)"
+    url = "/defis?promo=5"
+    parent = "impact"
+    weight = 4
+
+  [[menu.nav]]
+    name = "4e promotion (2020–2021)"
+    url = "/defis?promo=4"
+    parent = "impact"
+    weight = 5
+
+  [[menu.nav]]
+    name = "Designers d’intérêt général (2019–2020)"
+    url = "/defis?promo=3-dig"
+    parent = "impact"
+    weight = 6
+
+  [[menu.nav]]
+    name = "3e promotion (2019)"
+    url = "/defis?promo=3"
+    parent = "impact"
+    weight = 7
+
+  [[menu.nav]]
+    name = "2e promotion (2018)"
+    url = "/defis?promo=2"
+    parent = "impact"
+    weight = 8
+
+  [[menu.nav]]
+    name = "1re promotion (2017)"
+    url = "/defis?promo=1"
+    parent = "impact"
+    weight = 9
+
+  [[menu.nav]]
+    name = "La communauté EIG"
     url = "/participants"
     identifier = "participants"
     weight = 3
-  
+
   [[menu.nav]]
-    name = "Entrepreneur·e·s"
+    name = "Les entrepreneur·e·s"
     url = "/talents"
     parent = "participants"
     weight = 1
 
   [[menu.nav]]
-    name = "Sponsors"
+    name = "Les sponsors"
     url = "/agents"
     parent = "participants"
     weight = 2
 
   [[menu.nav]]
-    name = "Équipe"
+    name = "L’équipe du programme"
     url = "/equipe"
     identifier = "team"
-    weight = 4
-  [[menu.nav]]
-    name = "Participer"
-    url = "/participer"
-    identifier = "participate"
-    weight = 5
-  [[menu.nav]]
-    name = "Contact"
-    url = "/contact"
-    identifier = "contact"
-    weight = 6
+    parent = "participants"
+    weight = 3
