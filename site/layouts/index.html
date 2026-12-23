@@ -169,17 +169,17 @@
     </div>
     <div class="fr-grid-row fr-grid-row--gutters fr-grid-row--center">
       {{ range $index, $tile := .Params.medias.tiles }}
-      <div class="fr-col-6 fr-col-sm-3 fr-col-lg-2">
-        <div class="fr-tile fr-enlarge-link">
-          <div class="fr-tile__body">
-            <h4 class="fr-tile__title">
-              {{ with $tile.link }}<a href="{{ . }}" class="fr-tile__link" target="_blank">{{ end }}
+      <div class="fr-col-12 fr-col-sm-6 fr-col-lg-3">
+        <div class="fr-card fr-enlarge-link">
+          <div class="fr-card__body">
+            <h4 class="fr-card__title">
+              {{ with $tile.link }}<a href="{{ . }}" class="fr-card__link" target="_blank">{{ end }}
                 {{ $tile.title }}
                 {{ with $tile.link }}</a>{{ end }}
             </h4>
           </div>
-          <div class="fr-tile__img">
-            <img src="{{ $tile.image }}" class="fr-responsive-img" alt="" />
+          <div class="fr-card__img">
+            <img src="{{ $tile.image }}" class="fr-responsive-img" style="object-fit: cover;" alt="" />
           </div>
         </div>
       </div>
