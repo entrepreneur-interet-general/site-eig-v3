@@ -69,29 +69,27 @@
           {{ range .Site.Menus.nav }}
           {{ $active := or ($current.IsMenuCurrent "nav" .) ($current.HasMenuCurrent "nav" .) }}
           {{ $active = or $active (eq .Identifier $current.Params.menu) }}
-          {{ $active = or $active (and (eq .Name "Défis") (eq $current.Section "defis")) }}
-          {{ $active = or $active (and (eq .Name "Participants") (eq $current.RelPermalink "/talents/")) }}
-          {{ $active = or $active (and (eq .Name "Participants") (eq $current.RelPermalink "/agents/")) }}
 
-          {{ if(eq $current.Section "personnes") }}
-          {{ $active = or $active (and (eq .Name "Équipe") (eq $current.Params.role "agent-programme")) }}
-          {{ $active = or $active (and (eq .Name "Équipe") (eq $current.Params.role "agent-ecosysteme")) }}
-          {{ $active = or $active (and (eq .Name "Participants") (eq $current.Params.role "participant")) }}
-          {{ $active = or $active (and (eq .Name "Participants") (eq $current.Params.role "agent-public")) }}
+          {{ if eq .Identifier "program" }}
+            {{ $active = or $active (eq $current.Section "participer") }}
           {{ end }}
 
-          {{ $active = or $active (and (eq .Name "Participer") (eq $current.RelPermalink "/participer/candidats/")) }}
-          {{ $active = or $active (and (eq .Name "Participer") (eq $current.RelPermalink
-          "/participer/candidats/postuler/")) }}
-          {{ $active = or $active (and (eq .Name "Participer") (eq $current.RelPermalink
-          "/participer/administrations/")) }}
-          {{ $active = or $active (and (eq .Name "Participer") (eq $current.RelPermalink
-          "/participer/administrations/proposer/")) }}
+          {{ if eq .Identifier "impact" }}
+            {{ $active = or $active (eq $current.Section "defis") }}
+          {{ end }}
+
+          {{ if eq .Identifier "participants" }}
+            {{ $active = or $active (in (slice "/talents" "/talents/" "/agents" "/agents/" "/equipe" "/equipe/") $current.RelPermalink) }}
+            {{ if eq $current.Section "personnes" }}
+              {{ $active = or $active (in (slice "participant" "agent-public" "agent-programme" "agent-ecosysteme") $current.Params.role) }}
+            {{ end }}
+          {{ end }}
+
           {{ if .HasChildren }}
           <li class="fr-nav__item">
-            <button class="fr-nav__btn" aria-expanded="false" aria-controls="menu-807" {{ if $active }}
+            <button class="fr-nav__btn" aria-expanded="false" aria-controls="menu-{{ .Identifier }}" {{ if $active }}
               aria-current="true" {{ end }}>{{ .Name }}</button>
-            <div class="fr-collapse fr-menu" id="menu-807">
+            <div class="fr-collapse fr-menu" id="menu-{{ .Identifier }}">
               <ul class="fr-menu__list">
                 {{ range .Children }}
                 <li>
