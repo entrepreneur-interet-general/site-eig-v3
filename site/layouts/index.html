@@ -8,9 +8,18 @@
     <div class="fr-container">
       <div class="c-hero__inner">
         <h1>{{ replace .Params.hero.title "\n" "<br />" | safeHTML }}</h1>
-        {{ if ne .Params.hero.btn.title "" }}
-        <a href="{{ .Params.hero.btn.url }}" class="fr-btn">{{ .Params.hero.btn.title }}</a>
-        {{ end }}
+        <ul class="fr-btns-group fr-btns-group--inline-md">
+          {{ with .Params.hero.btn }}
+            {{ if and .title .url }}
+              <li><a href="{{ .url }}" class="fr-btn">{{ .title }}</a></li>
+            {{ end }}
+          {{ end }}
+          {{ with .Params.hero.btn2 }}
+            {{ if and .title .url }}
+              <li><a href="{{ .url }}" class="fr-btn fr-btn--secondary">{{ .title }}</a></li>
+            {{ end }}
+          {{ end }}
+        </ul>
       </div>
     </div>
   </div>
