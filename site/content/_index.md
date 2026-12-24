@@ -2,8 +2,11 @@
 title: Page d'accueil
 hero:
   btn:
-    title: ""
-    url: ""
+    title: Découvrir leurs parcours
+    url: /talents
+  btn2:
+    title: Le programme en pratique
+    url: /programme
   title: |-
     Des entrepreneur·e·s
     en résidence dans l’État

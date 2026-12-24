@@ -4,18 +4,18 @@ layout: page
 url: /plan-du-site
 ---
 ## [Accueil](https://eig.numerique.gouv.fr/)
-## [Programme](https://eig.numerique.gouv.fr/programme/)
-## [Défis](https://eig.numerique.gouv.fr/defis/)
-## Participant(e)s
-* [EIG](https://eig.numerique.gouv.fr/talents/)
-* [Sponsors](https://eig.numerique.gouv.fr/agents/)
-## [Équipe](https://eig.numerique.gouv.fr/equipe/)
+## [Le programme](https://eig.numerique.gouv.fr/programme/)
+## [Les projets](https://eig.numerique.gouv.fr/defis/)
+## La communauté
+* [Les entrepreneur·e·s](https://eig.numerique.gouv.fr/talents/)
+* [Les sponsors](https://eig.numerique.gouv.fr/agents/)
+* [L’équipe du programme](https://eig.numerique.gouv.fr/equipe/)
 ## [Participer](https://eig.numerique.gouv.fr/participer/)
-### Candidat(e)s
+### Pour les candidat·e·s
 * [Devenir EIG](https://eig.numerique.gouv.fr/participer/candidats/)
 * [Foire aux questions](https://eig.numerique.gouv.fr/participer/candidats/faq)
-### Administrations
-* [Administrations publiques](https://eig.numerique.gouv.fr/participer/administrations/)
+### Pour les administrations
+* [Accueillir un·e EIG](https://eig.numerique.gouv.fr/participer/administrations/)
 * [Foire aux questions](https://eig.numerique.gouv.fr/participer/administrations/faq)
 ## [Contact](https://eig.numerique.gouv.fr/contact/)
-## [Blog](https://eig.numerique.gouv.fr/blog/)
+## [Actualités](https://eig.numerique.gouv.fr/blog/)
