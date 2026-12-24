@@ -41,29 +41,29 @@ join:
     url: https://www.dailymotion.com/video/x8mglor
     external: true
 medias:
-  desc: Retrouvez les articles, tribunes et entretiens sur le programme EIG.
+  desc: Retrouvez les articles sur le programme, les projets et les entrepreneur·e·s.
   tiles:
+    - media: Atlantico
+      date: "11 janvier 2026"
+      title: "Le référentiel national des bâtiments : la création d'une base de données nationale"
+      image: https://www.projets-libres.org/wp-content/uploads/2025/11/logo-rnb-1200x630-1.png
+      link: https://www.projets-libres.org/podcast/s4e9-open-data-contruire-base-donnees-rnb/
+
+    - media: Cdurable !
+      date: "16 octobre 2025"
+      title: "Mathilde Le Roy, Entrepreneure d’intérêt général, répond aux 9 questions Cdurable"
+      image: https://cdurable.info/wp-content/uploads/2025/10/1737319304251.webp
+      link: https://cdurable.info/mathilde-le-roy-entrepreneure-dinteret-general-repond-aux-9-questions-cdurable/
+
+    - media: Projets libres
+      date: "24 avril 2025"
+      title: "Quand l’assemblée se penche concrètement sur l’impact des lois"
+      image: https://atlantico.codexcdn.net/assets/asCT6TXYFHAxu8BCD.jpg?width=1600&height=1200&quality=75
+      link: https://atlantico.fr/article/rdv/quand-lassemblee-se-penche-concretement-sur-limpact-des-lois-chroniques-parlementaires-samuel-le-goff
+
     - media: Acteurs publics
       date: "30 janvier 2024"
       title: L’État recentre son programme EIG sur les politiques prioritaires
       image: https://acteurspublics.fr/media/cache/default_news_big/upload/media/default/0001/24/145fef1d59c0562152ea3842165dfdd2b1e53417.jpeg
       link: https://acteurspublics.fr/articles/letat-recentre-son-programme-eig-sur-les-politiques-prioritaires
-
-    - media: Acteurs publics
-      date: "29 septembre 2023"
-      title: "Ishan Bhojwani : “La refonte des EIG répond à un manque de compétences de pilotage”"
-      image: https://acteurspublics.fr/media/cache/default_news_big/upload/media/default/0001/47/e352ec8aa093add585eb12dfb743599e3ae76815.jpeg
-      link: https://acteurspublics.fr/articles/ishan-bhojwani-la-refonte-des-entrepreneurs-dinteret-general-repond-a-un-manque-de-competences-de-haut-niveau
-
-    - media: Acteurs publics
-      date: "6 juillet 2022"
-      title: "“Je crois à la pollinisation avec le privé” : Stanislas Guerini esquisse sa vision"
-      image: https://acteurspublics.fr/media/cache/default_news_big/upload/media/default/0001/40/432fccf8510adf1a0248102463f28f58afa49804.jpeg
-      link: https://acteurspublics.fr/articles/je-crois-a-la-pollinisation-avec-le-prive-le-ministre-guerini-esquisse-sa-vision-de-la-transformation-numerique
-
-    - media: Les Échos Start
-      date: "7 octobre 2021"
-      title: Ils ont quitté le secteur de la tech pour entreprendre dans le public
-      image: https://media.lesechos.com/api/v1/images/view/615ec5698fe56f056b63bbb4/1280x720-webp/07070420995-web-tete.webp
-      link: https://start.lesechos.fr/travailler-mieux/metiers-reconversion/salaries-dans-la-tech-ils-ont-quitte-le-prive-pour-innover-dans-le-secteur-public-1352864
 ---
