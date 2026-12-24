@@ -109,7 +109,7 @@ Les vérifications de restitution de contenus ont été réalisées sur la base 
 
 ### Retour d’information et contact
 
-Si vous n’arrivez pas à accéder à un contenu ou à un service, vous pouvez contacter l’équipe du programme EIG pour être orienté(e) vers une alternative accessible ou obtenir le contenu sous une autre forme.
+Si vous n’arrivez pas à accéder à un contenu ou à un service, vous pouvez contacter l’équipe du programme EIG pour être orienté·e vers une alternative accessible ou obtenir le contenu sous une autre forme.
 
 * [Envoyer un message](https://eig.numerique.gouv.fr/contact/) à l’équipe du programme EIG.
 
@@ -119,7 +119,7 @@ Cette procédure est à utiliser dans le cas suivant :
 Vous avez signalé à la personne responsable du site internet un défaut d’accessibilité qui vous empêche d’accéder à un contenu ou à un des services du portail et vous n’avez pas obtenu de réponse satisfaisante.
 
 * [Faire une demande en ligne](https://formulaire.defenseurdesdroits.fr/formulaire_saisine/) auprès de la Défenseure des droits.
-* [Prendre rendez-vous](https://www.defenseurdesdroits.fr/saisir/delegues) avec un(e) délégué(e) dans votre région.
+* [Prendre rendez-vous](https://www.defenseurdesdroits.fr/saisir/delegues) avec un·e délégué·e dans votre région.
 * Envoyer un courrier postal gratuit, sans timbre, à l’adresse :
   Défenseur des droits\
   Libre réponse 71120\

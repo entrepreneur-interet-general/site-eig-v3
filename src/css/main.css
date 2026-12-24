@@ -160,6 +160,10 @@ img {
   overflow: hidden;
 }
 
+.fr-card--member .fr-card__title {
+  color: var(--bf500);
+}
+
 .fr-link--align {
   margin-left: -0.75rem;
 }

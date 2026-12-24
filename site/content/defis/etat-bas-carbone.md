@@ -28,12 +28,12 @@ Les services de l'État se heurtent à de réelles difficultés dans la réalisa
 
 #### Les besoins confirmés{.subtitle}
 ### Sans outil numérique, il est impossible pour la majorité des services de l’État de réaliser leurs BEGES, et donc d’initier un plan de transition
-Les rencontres avec les représentant(e)s des ministères et des administrations ont confirmé le besoin d’un outil numérique qui permette de centraliser la collecte des données et d’homogénéiser la méthodologie appliquée pour calculer les BEGES. Ainsi, le développement et le déploiement d’un tel outil doit permettre aux administrations de se concentrer davantage sur les plans de transition. 
+Les rencontres avec les représentant·e·s des ministères et des administrations ont confirmé le besoin d’un outil numérique qui permette de centraliser la collecte des données et d’homogénéiser la méthodologie appliquée pour calculer les BEGES. Ainsi, le développement et le déploiement d’un tel outil doit permettre aux administrations de se concentrer davantage sur les plans de transition. 
 Par ailleurs, il est également exprimé un besoin au niveau de l'État de pouvoir établir un BEGES agrégé à différentes mailles (pôles ministériels, préfectures, ensemble des services de l’Etat), pour faciliter les travaux de planification écologique et mettre en œuvre la politique prioritaire du gouvernement : un État exemplaire en matière de développement durable.
 
 #### Le concept expérimenté{.subtitle}
 ### Une application Web qui permet aux différents services de l’État de calculer leurs BEGES
-L'application Web "État Bas Carbone" a été essentiellement conçue pour répondre aux besoins des correspondant(E)s des Services Publics Écoresponsables (SPE), en leur permettant de réaliser et de suivre le BEGES de leur pôle ministériel ou de leur préfecture. Cet outil permet La collecte automatisée de l'ensemble des données nécessaires à l'établissement des BEGES, de façon centralisée à l’échelle interministérielle, ainsi que la réalisation des calculs, conformément à une méthodologie harmonisée et transparente, et la publication des résultats à différentes mailles.
+L'application Web "État Bas Carbone" a été essentiellement conçue pour répondre aux besoins des correspondant·e·s des Services Publics Écoresponsables (SPE), en leur permettant de réaliser et de suivre le BEGES de leur pôle ministériel ou de leur préfecture. Cet outil permet La collecte automatisée de l'ensemble des données nécessaires à l'établissement des BEGES, de façon centralisée à l’échelle interministérielle, ainsi que la réalisation des calculs, conformément à une méthodologie harmonisée et transparente, et la publication des résultats à différentes mailles.
 
 {{< dailymotion x8aklbl "Vidéo de présentation du défi Etat bas carbone">}}
 

@@ -6,7 +6,7 @@ description: Dispositif dédié aux étudiants de l'enseignement supérieur, SPE
 who: Direction générale de l'enseignement supérieur et de l'insertion
   professionnelle
 themes:
-  - Santé
+  - Enseignement supérieur
 promos:
   - Promotion 7
 town: Paris

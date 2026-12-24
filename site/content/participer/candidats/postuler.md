@@ -43,7 +43,6 @@ questions: Pour toute question sur les modalités, n'hésitez pas à [contacter
 join:
   image: https://www.eig.numerique.gouv.fr/img/eig6-1500x500.jpeg
   title: Retrouvez-nous sur les réseaux
-  desc: Pour être informé(e) de l'actualité des Entrepreneur(e)s d'intérêt
-    général, suivez-nous sur LinkedIn !
+  desc: Pour être informé·e de l'actualité des Entrepreneur·e·s d’intérêt général, suivez-nous sur LinkedIn !
   link: https://www.linkedin.com/company/eigforever/
 ---

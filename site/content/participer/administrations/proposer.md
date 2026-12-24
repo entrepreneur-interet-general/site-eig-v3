@@ -8,10 +8,10 @@ callout:
     susceptible de bénéficier de l'envoi en mission d'EIG ?
 
 
-    Nous vous invitons à déposer un [dossier de candidature](https://www.demarches-simplifiees.fr/commencer/aap-eig7) à la 7ème promotion des Entrepreneur(e)s d'intérêt général.
+    Nous vous invitons à déposer un [dossier de candidature](https://www.demarches-simplifiees.fr/commencer/aap-eig7) à la 7ème promotion des Entrepreneur·e·s d’intérêt général.
 
 
-    Un jury de sélection se tiendra tous les deux mois, tout au long de l’année 2024, pour évaluer les dossiers et proposer des entretiens aux candidat(e)s présélectionné(e)s.
+    Un jury de sélection se tiendra tous les deux mois, tout au long de l’année 2024, pour évaluer les dossiers et proposer des entretiens aux candidat·e·s présélectionné·e·s.
 how:
   title: 2 étapes clés
   desc: >-
