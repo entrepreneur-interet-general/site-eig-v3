@@ -1,6 +1,77 @@
+{{ $seoTitle := printf "%s – EIG" .Title }}
+{{ $seoDescription := .Description }}
+
+{{ if .IsHome }}
+  {{ $seoTitle = "Entrepreneur·e·s d’intérêt général – Programme EIG" }}
+  {{ if not $seoDescription }}
+    {{ $seoDescription = .Params.intro.desc }}
+  {{ end }}
+
+{{ else if eq .Layout "program" }}
+  {{ $seoTitle = "Entreprendre au service des politiques publiques – EIG" }}
+
+{{ else if eq .Layout "impact" }}
+  {{ $seoTitle = "Les projets accompagnés – Programme EIG" }}
+
+{{ else if eq .Layout "team" }}
+  {{ $seoTitle = "L’équipe du programme EIG" }}
+
+{{ else if and .IsPage (eq .Section "defis") }}
+  {{ with .Params.who }}
+    {{ $seoTitle = printf "%s – %s – EIG" $.Title . }}
+  {{ end }}
+
+{{ else if and .IsPage (eq .Section "personnes") }}
+  {{ with .Params.job }}
+    {{ $seoTitle = printf "%s – %s – EIG" $.Title . }}
+  {{ end }}
+  {{ if not $seoDescription }}
+    {{ with .Params.job }}
+      {{ $seoDescription = printf "%s – %s. Découvrez son parcours au sein de la communauté du programme EIG." $.Title . }}
+    {{ else }}
+      {{ $seoDescription = printf "Découvrez le parcours de %s au sein de la communauté du programme EIG." .Title }}
+    {{ end }}
+  {{ end }}
+
+{{ else if eq .Layout "candidates" }}
+  {{ if not $seoDescription }}
+    {{ $seoDescription = "Découvrez les profils recherchés, les missions et les modalités de recrutement des entrepreneur·e·s d’intérêt général." }}
+  {{ end }}
+
+{{ else if eq .Layout "admins" }}
+  {{ if not $seoDescription }}
+    {{ $seoDescription = "Découvrez comment mobiliser des compétences entrepreneuriales au sein d’une administration grâce au programme EIG : profils, critères et modalités." }}
+  {{ end }}
+
+{{ else if and (eq .Section "blog") (not .IsPage) }}
+  {{ if not $seoDescription }}
+    {{ $seoDescription = "Retrouvez les actualités, les témoignages et les retours d’expérience du programme Entrepreneur·e·s d’intérêt général." }}
+  {{ end }}
+{{ end }}
+
+{{ if not $seoDescription }}
+  {{ with .Params.desc }}
+    {{ $seoDescription = . | markdownify | plainify }}
+  {{ end }}
+{{ end }}
+
+{{ if not $seoDescription }}
+  {{ if .IsPage }}
+    {{ with .Summary }}
+      {{ $seoDescription = . | plainify | truncate 180 }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+
+{{ if not $seoDescription }}
+  {{ $seoDescription = printf "%s : retrouvez les informations du programme Entrepreneur·e·s d’intérêt général." .Title }}
+{{ end }}
+
+{{ $seoDescription = $seoDescription | plainify | htmlUnescape | replaceRE "\\s+" " " }}
+
 <head>
   <link href="/dsfr.css" rel="stylesheet">
-  <title>{{ $.Site.Title }} - {{ .Title }}</title>
+  <title>{{ $seoTitle }}</title>
 
   {{ $stylesheet := .Site.Data.webpack.main }}
   {{ with $stylesheet.css }}
@@ -12,29 +83,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <base href="{{ if getenv " CONTEXT" }}{{ cond (eq "production" (getenv "CONTEXT" )) (getenv "URL" )
     (getenv "DEPLOY_PRIME_URL" ) }}{{ else }}{{ $.Site.BaseURL }}{{ end }}">
-  {{ if .Description }}
-  <meta name="description" content="{{ .Description }}" />
-  {{ else }}
-  <meta name="description" content="Entreprendre pour le service public" />
-  {{ end }}
+  <meta name="description" content="{{ $seoDescription }}">
 
   <!-- Favicons -->
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png"><!-- 180×180 -->
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <!-- si favicon.ico peut etre placé à la racine du serveur, retirer la ligne ci-dessous -->
-  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon"><!-- 32×32 -->
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
   <link rel="manifest" href="/manifest.webmanifest" crossorigin="use-credentials">
 
   <!-- Open Graph -->
-  <meta property="og:type" content="business.business">
-  <meta property="og:title" content="{{ .Title }}">
+  <meta property="og:type" content="{{ if and .IsPage (eq .Section "blog") }}article{{ else }}website{{ end }}">
+  <meta property="og:title" content="{{ $seoTitle }}">
+  <meta property="og:description" content="{{ $seoDescription }}">
   <meta property="og:image"
     content="{{ $.Site.BaseURL }}{{ if .Params.ogImage }}{{ .Params.ogImage }}{{ else if .Params.image }}{{ .Params.image }}{{ else }}img/og-image.jpg{{ end }}">
 
   <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:title" content="{{ .Title }}">
-  <meta property="twitter:image"
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ $seoTitle }}">
+  <meta name="twitter:description" content="{{ $seoDescription }}">
+  <meta name="twitter:image"
     content="{{ $.Site.BaseURL }}{{ if .Params.ogImage }}{{ .Params.ogImage }}{{ else if .Params.image }}{{ .Params.image }}{{ else }}img/og-image.jpg{{ end }}">
 
   {{ if .IsHome }}
