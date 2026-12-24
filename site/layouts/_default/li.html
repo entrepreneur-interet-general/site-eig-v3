@@ -13,6 +13,10 @@
     <p class="fr-card__desc c-project-card__desc">{{ .Description }}</p>
   </div>
   <div class="fr-card__img {{ if .Params.isSET }}is-set{{ end }}">
-    <img src="{{ if .Params.image }}/{{ .Params.image }}{{ else }}/img/logo_beta.png{{ end }}" class="fr-responsive-img" alt="" />
+    {{ with .Params.card_image }}
+    <img src="{{ . | relURL }}" class="fr-responsive-img" style="object-fit: cover;" alt="" />
+    {{ else }}
+    <img src="{{ (.Params.image | default "img/eig1-default-1-.svg") | relURL }}" class="fr-responsive-img" alt="" />
+    {{ end }}
   </div>
 </div>

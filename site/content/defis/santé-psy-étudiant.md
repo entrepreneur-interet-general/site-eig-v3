@@ -1,5 +1,6 @@
 ---
 title: Santé Psy Étudiant
+card_image: img/projets/sante-psy-etudiant.png
 description: Bénéficier de consultations avec des psychologues validés par les services médicaux des universités sans avance de frais
 who: Direction générale de l'enseignement supérieur et de l'insertion
   professionnelle

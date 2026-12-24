@@ -54,7 +54,20 @@ collections: # A list of collections the CMS should be able to edit
                 value_field: "title",
                 search_fields: ["title"],
             }
-          - { label: "Image", name: "image", widget: "image", required: false }
+          - {
+                label: "Logo ou pictogramme du projet",
+                name: "image",
+                widget: "image",
+                required: false,
+                hint: "Affiché sur la fiche du projet et sur sa carte en l’absence d’illustration. Si ce champ est vide, le pictogramme EIG est utilisé.",
+            }
+          - {
+                label: "Illustration de la carte",
+                name: "card_image",
+                widget: "image",
+                required: false,
+                hint: "Affichée uniquement sur les cartes du projet, en page d’accueil et dans la liste des projets. Format horizontal 16:9 recommandé.",
+            }
           - {
                 label: "Image partage (1200x627)",
                 name: "ogImage",

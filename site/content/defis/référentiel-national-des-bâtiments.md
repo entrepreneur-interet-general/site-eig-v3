@@ -1,5 +1,6 @@
 ---
 title: Référentiel National des Bâtiments
+card_image: img/projets/referentiel-national-batiments.png
 description: >+
   Référencer l’intégralité des bâtiments du territoire français au sein d’un
   géocommun
