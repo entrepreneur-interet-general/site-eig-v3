@@ -1,11 +1,16 @@
 <div class="fr-card fr-enlarge-link">
   <div class="fr-card__body">
-    <p class="fr-card__detail">
-      {{ range $index, $themes := .Params.themes }} {{ . }}{{ end }}</p>
-    <h4 class="fr-card__title">
+    {{ with .Params.themes }}
+    <ul class="fr-tags-group fr-mb-2v">
+      {{ range . }}
+      <li><p class="fr-tag">{{ . }}</p></li>
+      {{ end }}
+    </ul>
+    {{ end }}
+    <h4 class="fr-card__title u-color-primary">
       <a href="{{ if .Params.isSET }}{{ .Params.urlSET }}{{ else }}{{ .RelPermalink }}{{ end }}" {{ if .Params.isSET }}target="_blank"{{ end }} class="fr-card__link">{{ .Title }}</a>
     </h4>
-    <p class="fr-card__desc">{{ .Description | truncate 56 }}</p>
+    <p class="fr-card__desc c-project-card__desc">{{ .Description }}</p>
   </div>
   <div class="fr-card__img {{ if .Params.isSET }}is-set{{ end }}">
     <img src="{{ if .Params.image }}/{{ .Params.image }}{{ else }}/img/logo_beta.png{{ end }}" class="fr-responsive-img" alt="" />
