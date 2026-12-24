@@ -127,19 +127,7 @@
       {{ range $sponsors }}
         {{ if . }}
         <div class="fr-col-12 fr-col-sm-6 fr-col-lg-3">
-          <div class="fr-card fr-enlarge-link fr-card--member">
-            <div class="fr-card__body">
-              <h4 class="fr-card__title">
-                <a href="{{ .RelPermalink }}" class="fr-card__link">{{ .Title }}</a>
-              </h4>
-              {{ with .Params.defis }}
-              <p class="fr-card__detail">{{ delimit . ", " }}</p>
-              {{ end }}
-            </div>
-            <div class="fr-card__img">
-              <img src="/{{ .Params.image }}" class="fr-responsive-img" alt="">
-            </div>
-          </div>
+          {{ .Render "li" }}
         </div>
         {{ end }}
       {{ end }}
@@ -184,18 +172,25 @@
       </div>
     </div>
     <div class="fr-grid-row fr-grid-row--gutters fr-grid-row--center">
-      {{ range $index, $tile := .Params.medias.tiles }}
+      {{ range $tile := .Params.medias.tiles }}
       <div class="fr-col-12 fr-col-sm-6 fr-col-lg-3">
-        <div class="fr-card fr-enlarge-link">
+        <div class="fr-card c-press-card {{ if $tile.link }}fr-enlarge-link{{ else }}fr-card--no-arrow{{ end }}">
           <div class="fr-card__body">
+            {{ if or $tile.media $tile.date }}
+            <p class="fr-card__detail">
+              {{ $tile.media }}{{ if and $tile.media $tile.date }} · {{ end }}{{ $tile.date }}
+            </p>
+            {{ end }}
             <h4 class="fr-card__title">
-              {{ with $tile.link }}<a href="{{ . }}" class="fr-card__link" target="_blank">{{ end }}
-                {{ $tile.title }}
-                {{ with $tile.link }}</a>{{ end }}
+              {{ if $tile.link }}
+              <a href="{{ $tile.link }}" class="fr-card__link" target="_blank" rel="noopener noreferrer">{{ $tile.title }}<span class="a11y_visually-hidden"> (nouvel onglet)</span></a>
+              {{ else }}
+              {{ $tile.title }}
+              {{ end }}
             </h4>
           </div>
           <div class="fr-card__img">
-            <img src="{{ $tile.image }}" class="fr-responsive-img" style="object-fit: cover;" alt="" />
+            <img src="{{ $tile.image }}" class="fr-responsive-img" style="object-fit: cover;" alt="">
           </div>
         </div>
       </div>

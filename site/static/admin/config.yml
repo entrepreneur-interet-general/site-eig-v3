@@ -364,23 +364,35 @@ collections: # A list of collections the CMS should be able to edit
                           [
                               { label: Description, name: desc, widget: text },
                               {
-                                  label: Tuiles,
+                                  label: "Articles de presse",
                                   name: tiles,
                                   widget: list,
                                   fields:
                                       [
                                           {
-                                              label: Title,
+                                              label: "Média",
+                                              name: media,
+                                              widget: string,
+                                          },
+                                          {
+                                              label: "Date de publication",
+                                              name: date,
+                                              widget: string,
+                                              hint: "Exemples : 30 janvier 2024, janvier 2024 ou 2024",
+                                          },
+                                          {
+                                              label: "Titre de l’article",
                                               name: title,
                                               widget: string,
                                           },
                                           {
-                                              label: Image,
+                                              label: "Illustration",
                                               name: image,
                                               widget: image,
+                                              hint: "Importer une image ou renseigner une URL distante",
                                           },
                                           {
-                                              label: Lien,
+                                              label: "Lien vers l’article",
                                               name: link,
                                               widget: string,
                                               required: false,

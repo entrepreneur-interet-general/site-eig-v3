@@ -175,6 +175,24 @@ img {
   color: var(--bf500);
 }
 
+.fr-card p.fr-tag {
+  color: var(--bf500-plain);
+  background-color: var(--bf200-bf300);
+}
+
+/* Cartes : permettre la lecture des informations secondaires */
+.fr-card--member .fr-card__detail,
+.c-press-card .fr-card__detail {
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+}
+
+/* Cartes de presse : icône de lien externe */
+.fr-card.c-press-card.fr-enlarge-link .fr-card__body::after {
+  content: "\f11f";
+}
+
 .fr-link--align {
   margin-left: -0.75rem;
 }
