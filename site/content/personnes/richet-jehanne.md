@@ -1,6 +1,6 @@
 ---
 title: "RICHET Jehanne "
-job: Porteuse du projet SMASH
+job: Porteuse de projet
 desc: ""
 promos:
   - Promotion 5

@@ -1,6 +1,6 @@
 ---
 title: Alexandre Peruch
-job: "Porteur suppléant "
+job: Porteur de projet
 role: agent-public
 defis:
   - CyberImpact

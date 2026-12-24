@@ -1,6 +1,6 @@
 ---
 title: "Sami Moustachir "
-job: Data scientist
+job: Porteur de projet
 promos:
   - Promotion 2
 role: agent-public

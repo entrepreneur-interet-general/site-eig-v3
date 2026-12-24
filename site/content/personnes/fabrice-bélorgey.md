@@ -1,6 +1,6 @@
 ---
 title: Fabrice Bélorgey
-job: Porteur
+job: Porteur de projet
 promos:
   - Promotion 6
 role: agent-public

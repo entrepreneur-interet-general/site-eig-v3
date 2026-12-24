@@ -1,6 +1,6 @@
 ---
 title: Albane Miron De L'Espinay
-job: Porteuse
+job: Porteuse de projet
 promos:
   - Promotion 6
 role: agent-public
