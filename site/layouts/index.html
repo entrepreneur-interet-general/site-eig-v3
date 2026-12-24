@@ -139,26 +139,36 @@
 </div>
 {{ end }}
 
-{{ if ne .Params.join.title "" }}
-<div class="c-join">
-  <div class="fr-container">
-    <div class="fr-grid-row fr-grid-row--gutters">
-      <div class="fr-col-12 fr-col-md-5 fr-displayed-md">
-        <div class="c-join__img">
-          <img src="{{ .Params.join.image }}" alt="">
-        </div>
-      </div>
-      <div class="fr-col-12 fr-col-md-7">
-        <h2 class="fr-h1">{{ .Params.join.title }}</h2>
-        <p class="fr-text--lead">{{ .Params.join.sub }}</p>
-        {{ if ne .Params.join.btn.title "" }}
-        <a href="{{ .Params.join.btn.url }}" class="fr-btn" {{ if .Params.join.btn.external }}target="_blank" {{ end
-          }}>{{ .Params.join.btn.title }}</a>
+{{ with .Params.join }}
+{{ if .title }}
+<section class="c-join" aria-labelledby="video-title">
+  {{ with .image }}
+  <div class="c-join__img">
+    <img src="{{ . | relURL }}" alt="">
+  </div>
+  {{ end }}
+  <div class="fr-container c-join__content">
+    <div class="c-join__inner">
+      <h2 class="fr-h1" id="video-title">{{ .title }}</h2>
+      {{ with .sub }}
+      <p class="fr-text--lead">{{ . }}</p>
+      {{ end }}
+      <ul class="fr-btns-group fr-btns-group--inline-md">
+        {{ with .btn }}
+        {{ if and .title .url }}
+        <li><a href="{{ .url }}" class="fr-btn" {{ if .external }}target="_blank" rel="noopener noreferrer"{{ end }}>{{ .title }}</a></li>
         {{ end }}
-      </div>
+        {{ end }}
+        {{ with .btn2 }}
+        {{ if and .title .url }}
+        <li><a href="{{ .url }}" class="fr-btn fr-btn--secondary" {{ if .external }}target="_blank" rel="noopener noreferrer"{{ end }}>{{ .title }}</a></li>
+        {{ end }}
+        {{ end }}
+      </ul>
     </div>
   </div>
-</div>
+</section>
+{{ end }}
 {{ end }}
 
 <div class="c-section c-section--white fr-mb-10v">
