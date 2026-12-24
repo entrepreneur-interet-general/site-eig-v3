@@ -6,6 +6,7 @@ description: Pérenniser le système de transports sanitaires en apportant des
 who: Délégation au numérique en santé
 themes:
   - Santé
+  - Mobilités
 promos:
   - Promotion 7
 town: Paris
