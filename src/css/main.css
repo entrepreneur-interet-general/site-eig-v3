@@ -30,7 +30,7 @@ img {
 }
 
 .fr-card__img {
-  background-color: #bff1f1;
+  background-color: #f6f6f6;
 
   img {
     .fr-card:not(.fr-card--member):not(.fr-card--horizontal) & {
@@ -40,7 +40,7 @@ img {
 }
 
 .fr-card__img.is-set {
-  background-color: #dbddf2
+  background-color: #f6f6f6
 }
 
 .fr-card__detail {
@@ -145,6 +145,17 @@ img {
   }
 }
 
+.fr-card,
+.fr-card.fr-enlarge-link {
+  background-color: var(--w);
+  border: 1px solid var(--g400);
+}
+
+.fr-card.fr-enlarge-link {
+  --color-hover: var(--block-color-hover);
+  --color-active: var(--block-color-active);
+}
+
 .fr-card {
   .fr-card__img {
     img {
@@ -160,7 +171,7 @@ img {
   overflow: hidden;
 }
 
-.fr-card--member .fr-card__title {
+.fr-card__title {
   color: var(--bf500);
 }
 

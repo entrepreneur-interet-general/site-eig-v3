@@ -1,7 +1,7 @@
 .c-section {
   padding: 2rem 0;
   /* background-color: rgba(0, 200, 199, 0.1); */
-  background-color: #f2f2f9;
+  background-color: #f6f6f6;
 
 
   &--white {
@@ -9,7 +9,7 @@
   }
 
   &--blue {
-    background-color: #f2f2f9;
+    background-color: #f6f6f6;
   }
 
   @media (min-width: 48em) {
