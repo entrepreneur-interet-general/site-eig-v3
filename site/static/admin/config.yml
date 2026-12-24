@@ -317,53 +317,82 @@ collections: # A list of collections the CMS should be able to edit
                           ],
                   }
                 - {
-                      label: Rejoindre,
+                      label: "Bandeau vidéo",
                       name: join,
                       widget: object,
                       fields:
                           [
                               {
-                                  label: Image,
+                                  label: "Image de fond",
                                   name: image,
                                   widget: image,
                                   required: false,
                               },
                               {
-                                  label: Titre,
+                                  label: "Titre",
                                   name: title,
                                   widget: string,
                                   required: false,
                               },
                               {
-                                  label: Sous-titre,
+                                  label: "Sous-titre",
                                   name: sub,
                                   widget: string,
                                   required: false,
                               },
                               {
-                                  label: Bouton,
+                                  label: "Bouton principal",
                                   name: btn,
                                   widget: object,
                                   required: false,
                                   fields:
                                       [
                                           {
-                                              label: Title,
+                                              label: "Libellé",
                                               name: title,
                                               widget: string,
                                               required: false,
                                           },
                                           {
-                                              label: URL,
+                                              label: "URL",
                                               name: url,
                                               widget: string,
                                               required: false,
                                           },
                                           {
-                                              label: Externe,
+                                              label: "Ouvrir dans un nouvel onglet",
                                               name: external,
                                               widget: boolean,
                                               required: false,
+                                              default: false,
+                                          },
+                                      ],
+                              },
+                              {
+                                  label: "Bouton secondaire",
+                                  name: btn2,
+                                  widget: object,
+                                  required: false,
+                                  fields:
+                                      [
+                                          {
+                                              label: "Libellé",
+                                              name: title,
+                                              widget: string,
+                                              required: false,
+                                          },
+                                          {
+                                              label: "URL",
+                                              name: url,
+                                              widget: string,
+                                              required: false,
+                                          },
+                                          {
+                                              label: "Ouvrir dans un nouvel onglet",
+                                              name: external,
+                                              widget: boolean,
+                                              required: false,
+                                              default: false,
                                           },
                                       ],
                               },

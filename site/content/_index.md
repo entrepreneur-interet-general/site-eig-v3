@@ -33,13 +33,17 @@ agents:
     - Fabrice Bélorgey
     - Marielle Chrisment
 join:
-  image: img/eig-6-ceremonie-photo-promo.jpg
-  sub: Découvrez les pitchs d’entrepreneur·e·s
+  image: img/hero-2.jpg
   title: Regards sur l’innovation publique
+  sub: ""
   btn:
-    title: Regarder la vidéo
-    url: https://www.dailymotion.com/video/x8mglor
-    external: true
+    title: Revoir la cérémonie
+    url: /blog/regards-sur-linnovation-publique-2eme-edition/
+    external: false
+  btn2:
+    title: Entreprendre pour l’État
+    url: /blog/quest-ce-quentreprendre-pour-le-service-public/
+    external: false
 medias:
   desc: Retrouvez les articles sur le programme, les projets et les entrepreneur·e·s.
   tiles:
