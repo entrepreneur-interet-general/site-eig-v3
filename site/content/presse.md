@@ -18,9 +18,9 @@ agents:
 
 ### En 2024
 
-#### Questionner les finalités des programmes : le cas de Entrepreneur·e·s d’intérêt général
+#### Questionner les finalités des programmes : le cas de Entrepreneur(e)s d’intérêt général
 
-[Horizons publics, 3 septembre 2024](https://www.horizonspublics.fr/questionner-les-finalites-des-programmes-le-cas-de-entrepreneures-dinteret-general) : « Le programme Entrepreneur·e·s d’intérêt général (EIG) incarne cette nouvelle vague de la réforme de l’État qui fonctionne ”en mode commando” et ”à bride courte” en tentant de contourner les supposées lourdeurs et pesanteurs de la bureaucratie administrative par des leviers issus de l’extérieur. Quel est l’écart entre les promesses du programme et les finalités qu’il sert réellement ?. Cet article s’appuie sur enquête de terrain (entretiens et observation participante) réalisée sur la période 2019/2020 auprès de la troisième promotion. »
+[Horizons publics, 3 septembre 2024](https://www.horizonspublics.fr/questionner-les-finalites-des-programmes-le-cas-de-entrepreneures-dinteret-general) : « Le programme Entrepreneur(e)s d’intérêt général (EIG) incarne cette nouvelle vague de la réforme de l’État qui fonctionne ”en mode commando” et ”à bride courte” en tentant de contourner les supposées lourdeurs et pesanteurs de la bureaucratie administrative par des leviers issus de l’extérieur. Quel est l’écart entre les promesses du programme et les finalités qu’il sert réellement ?. Cet article s’appuie sur enquête de terrain (entretiens et observation participante) réalisée sur la période 2019/2020 auprès de la troisième promotion. »
 
 #### L’État recentre son programme EIG sur les politiques prioritaires
 
