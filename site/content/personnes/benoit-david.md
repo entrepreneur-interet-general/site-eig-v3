@@ -1,6 +1,6 @@
 ---
 title: Benoit David
-job: Porteur
+job: Porteur de projet
 promos:
   - Promotion 6
 role: agent-public

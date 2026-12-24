@@ -1,6 +1,6 @@
 ---
 title: Emilie Jeannesson-Mange
-job: Porteuse
+job: Porteuse de projet
 promos:
   - Promotion 6
 role: agent-public

@@ -1,6 +1,6 @@
 ---
 title: Raphaële Héno
-job: Porteuse
+job: Porteuse de projet
 promos:
   - Promotion 6
 role: agent-public

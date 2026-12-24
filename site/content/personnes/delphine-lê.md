@@ -1,6 +1,6 @@
 ---
 title: Delphine Lê
-job: Porteuse de projets
+job: Porteuse de projet
 promos:
   - Promotion 3
 role: agent-public
