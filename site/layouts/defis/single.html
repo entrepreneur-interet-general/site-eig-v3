@@ -23,7 +23,7 @@
       <div class="c-project-head fr-mb-8v">
         <div class="fr-grid-row fr-grid-row--gutters">
           <div class="fr-col-12 fr-col-lg-3">
-            <img src="/{{ .Params.image }}" alt="" class="c-project-head__picto">
+            <img src="{{ (.Params.image | default "img/eig1-default-1-.svg") | relURL }}" alt="" class="c-project-head__picto">
           </div>
           <div class="fr-col-12 fr-col-lg-9">
             <h1 class="c-project-head__title">{{ .Title }}</h1>

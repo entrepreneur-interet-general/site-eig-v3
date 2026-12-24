@@ -1,6 +1,7 @@
 ---
 title: Transports sanitaires
-description: Pérenniser le système de transports sanitaires en apportant des gains d'efficience, au bénéfice de toutes les parties prenantes.
+card_image: img/projets/transports-sanitaires.jpg
+description: Pérenniser le système de transports sanitaires en apportant des gains d'efficience, au bénéfice de toutes les parties prenantes
 who: Délégation au numérique en santé
 themes:
   - Santé
