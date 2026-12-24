@@ -1,5 +1,5 @@
 ---
-title: Les Entrepreneur(e)s d’intérêt général
+title: Les Entrepreneur·e·s d’intérêt général
 layout: talents
 url: /talents
 desc: "Design, ingénierie ou droit ; autodidaxie, reconversion ou recherche ;

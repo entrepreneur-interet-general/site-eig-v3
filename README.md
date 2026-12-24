@@ -7,7 +7,7 @@ Dans un contexte d’engagement de l’Etat en faveur de l’ouverture des donn�
 
 ## Fonctionnement général
 
-Le site fonctionne comme un CMS. Chaque modification opérée via le [back-office](https://eig.numerique.gouv.fr/admin/) a d'abord le statut de `draft`. Une branche est automatiquement créée pour chaque draft. Lorsque l'auteur(e) change le statut de la modification de `draft` à `publié`, la branche est automatiquement mergée à `master`. *Note : pour accéder au back-office, les contributeur·trice·s doivent être membres du répertoire Github.*
+Le site fonctionne comme un CMS. Chaque modification opérée via le [back-office](https://eig.numerique.gouv.fr/admin/) a d'abord le statut de `draft`. Une branche est automatiquement créée pour chaque draft. Lorsque l'auteur·e change le statut de la modification de `draft` à `publié`, la branche est automatiquement mergée à `master`. *Note : pour accéder au back-office, les contributeur·trice·s doivent être membres du répertoire Github.*
 
 ## Fonctionnement technique : Hugo template for Netlify CMS
 

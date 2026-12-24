@@ -24,7 +24,7 @@ La Sous-direction de l’innovation et de la transformation numérique (SDITN) d
 
 #### La problématique identifiée{.subtitle}
 ### L'accès à des jeux de données pertinents, annotés et exploitables par les data scientists en computer vision est complexe et coûteux
-Au cours des différents projets réalisés au sein de la SDITN, par exemple en matière de comptage de foules, les ingénieur(e)s en sciences de la donnée du ministère de l'Intérieur et des Outre-mer, spécialisé(e)s en vision par ordinateur, se sont retrouvé(e)s confronté(e)s à des difficultés liées aux biais algorithmiques présents dans leurs modèles. Ces modèles, lorsqu'ils sont issus d'organismes externes à la SDITN, peuvent se révéler être de réelles boîtes noires dont l'entraînement et les plages d'usage ne sont pas transparents.
+Au cours des différents projets réalisés au sein de la SDITN, par exemple en matière de comptage de foules, les ingénieur·e·s en sciences de la donnée du ministère de l'Intérieur et des Outre-mer, spécialisé·e·s en vision par ordinateur, se sont retrouvé·e·s confronté·e·s à des difficultés liées aux biais algorithmiques présents dans leurs modèles. Ces modèles, lorsqu'ils sont issus d'organismes externes à la SDITN, peuvent se révéler être de réelles boîtes noires dont l'entraînement et les plages d'usage ne sont pas transparents.
 
 #### Les besoins confirmés{.subtitle}
 ### Afin d'en assurer la performance et d'en limiter les biais, les modèles d'IA doivent faire l'objet de tests à partir de jeux de données variés

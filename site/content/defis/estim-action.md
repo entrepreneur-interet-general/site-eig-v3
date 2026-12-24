@@ -28,7 +28,7 @@ L’objectif du défi, depuis sa genèse, est d’accompagner les collectivités
 
 #### Les besoins confirmés{.subtitle}
 ### Les données de santé environnement sont éparpillées et l’accès à leur mise à jour n’est pas évident
-La première étape pour intégrer la santé environnement dans les politiques menées consiste généralement à dresser un diagnostic du territoire sur ces thématiques. Les agent(e)s rencontré(e)s au sein des collectivités territoriales nous ont permis de faire émerger trois problématiques principales rencontrées lors de la création de ce diagnostic :
+La première étape pour intégrer la santé environnement dans les politiques menées consiste généralement à dresser un diagnostic du territoire sur ces thématiques. Les agent·e·s rencontré·e·s au sein des collectivités territoriales nous ont permis de faire émerger trois problématiques principales rencontrées lors de la création de ce diagnostic :
 - Les données relatives à la santé environnementale sont produites par différents acteurs et sont donc éparpillées
 - Il n’est pas toujours simple de savoir quelle est la donnée la plus à jour
 - Des diagnostics ont déjà été réalisés mais cela prend beaucoup de temps. Le livrable est généralement un PDF statique qui devient rapidement obsolète.

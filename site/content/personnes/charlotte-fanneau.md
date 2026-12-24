@@ -11,7 +11,7 @@ expertises:
 image: img/1600427054398.jpeg
 linkedin: https://fr.linkedin.com/in/charlottefanneau
 ---
-Charlotte Fanneau a rejoint la 7ème promotion du programme Entrepreneur(e)s d'intérêt général en janvier 2025. Elle est directrice de l'impact de DomiFa au sein de la Direction Générale de la Cohésion Sociale.
+Charlotte Fanneau a rejoint la 7ème promotion du programme Entrepreneur·e·s d’intérêt général en janvier 2025. Elle est directrice de l'impact de DomiFa au sein de la Direction Générale de la Cohésion Sociale.
 
 Charlotte a co-fondé l'association Follow'Her en 2014 et la startup IA Heuritech en 2016 dont elle était co-dirigeante jusqu'en 2024. 
 

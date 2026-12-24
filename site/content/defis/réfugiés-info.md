@@ -1,7 +1,7 @@
 ---
 title: Réfugiés.info
 description: Donner de l'information simple et traduite aux personnes réfugiées
-  et à leurs accompagnant(e)s
+  et à leurs accompagnant·e·s
 who: Délégation interministérielle à l’accueil et à l’intégration des réfugiés
   (DIAIR)
 themes:

@@ -28,11 +28,11 @@ Les Directions Départementales des Territoires (DDT) contribuent à la prévent
 
 #### Les besoins confirmés{.subtitle}
 ### Visualiser la donnée en 3D permet de mieux la comprendre
-Au sein des services déconcentrés de l’État, les agent(e)s ont besoin de rendre accessibles les informations produites. Les responsables inondation doivent pouvoir présenter les scénarios sous plusieurs angles pour permettre aux élu(e)s de prendre des décisions. Celles-ci incluent les plans de préventions ou l’aménagement des territoires. Les agent(e)s confirment la valeur ajoutée de la 3D pour ces missions. Or les moyens mis à leur disposition ne permettent pas toujours d’accéder facilement à ce type de visualisation.
+Au sein des services déconcentrés de l’État, les agent·e·s ont besoin de rendre accessibles les informations produites. Les responsables inondation doivent pouvoir présenter les scénarios sous plusieurs angles pour permettre aux élu·e·s de prendre des décisions. Celles-ci incluent les plans de préventions ou l’aménagement des territoires. Les agent·e·s confirment la valeur ajoutée de la 3D pour ces missions. Or les moyens mis à leur disposition ne permettent pas toujours d’accéder facilement à ce type de visualisation.
 
 #### Le concept expérimenté{.subtitle}
 ### Un outil en ligne de visualisation 3D d’une inondation potentielle
-Observateur du territoire national en continue, l'IGN dispose de ressources stratégiques pour accompagner les acteurs publics dans la valorisation de données clés et répondre à des besoins multiples. Dans le cadre du défi EIG autour des géocommuns numériques, le service Inondata est un visualisateur 3D disponible en ligne, qui permet de visualiser les hauteurs et dynamiques d’eau d’une inondation potentielle par rapport à la description d’un territoire fournie par la donnée LiDAR HD. Les agent(e)s des unités de prévention des risques des DDT disposent d’un support de communication en 3D pour mieux échanger et aider à la compréhension du risque.
+Observateur du territoire national en continue, l'IGN dispose de ressources stratégiques pour accompagner les acteurs publics dans la valorisation de données clés et répondre à des besoins multiples. Dans le cadre du défi EIG autour des géocommuns numériques, le service Inondata est un visualisateur 3D disponible en ligne, qui permet de visualiser les hauteurs et dynamiques d’eau d’une inondation potentielle par rapport à la description d’un territoire fournie par la donnée LiDAR HD. Les agent·e·s des unités de prévention des risques des DDT disposent d’un support de communication en 3D pour mieux échanger et aider à la compréhension du risque.
 
 #### Plus d'informations{.subtitle}
 ### Comment contribuer au projet ?

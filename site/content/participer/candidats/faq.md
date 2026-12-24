@@ -1,5 +1,5 @@
 ---
-title: Foire aux questions - Candidat(e)s
+title: Foire aux questions - Candidat·e·s
 layout: faq
 questions:
   - title: Qui peut devenir EIG ?
@@ -23,9 +23,9 @@ questions:
 
       * Développeur ou développeuse
 
-      * Ingénieur(e) de la donnée ou « data engineer »
+      * Ingénieur·e de la donnée ou « data engineer »
 
-      * Ingénieur(e) des sciences de la donnée ou « data scientist »
+      * Ingénieur·e des sciences de la donnée ou « data scientist »
 
       * Juriste du numérique
 
@@ -43,7 +43,7 @@ questions:
       publiques.
 
 
-      Seul(e) ou en binôme avec un(e) autre EIG ou un(e) intrapreneur(e), les EIG (co)pilotent :
+      Seul·e ou en binôme avec un·e autre EIG ou un·e intrapreneur·e, les EIG (co)pilotent :
 
 
       * Soit un projet en amorce, où tout est à construire
@@ -78,34 +78,34 @@ questions:
       * Rennes : 28, Rue de la Pilate, 35136 Saint-Jacques-De-La-Lande
 
 
-      La localisation des mission dans les administrations partenaires dans lesquelles les EIG seront envoyé(e)s en mission sera indiquée à l'occasion des entretiens, en fonction du projet concerné.
+      La localisation des mission dans les administrations partenaires dans lesquelles les EIG seront envoyé·e·s en mission sera indiquée à l'occasion des entretiens, en fonction du projet concerné.
   - title: Est-il possible d'être EIG en télétravail ?
     desc: Le programme repose sur l'immersion dans les administrations partenaires.
       De ce fait, il ne permet pas de télétravail complet. La possibilité de
       télétravail partiel varie selon les administrations et devra être
       envisagée avec leur accord explicite.
   - desc: >-
-      * Pour les auto-entrepreneur(e)s, à la signature du contrat, il faudra
+      * Pour les auto-entrepreneur·e·s, à la signature du contrat, il faudra
       fournir une attestation sur l’honneur qu’elles et ils n’exerceront pas
       d’autre activité pendant la durée du contrat.
 
-      * Pour les autres (SARL, SAS), il faut apporter la preuve que l’entreprise est fermée ou en sommeil ou qu’elles et ils n’en sont plus dirigeant(e)s.
-    title: Les candidat(e)s ayant une entreprise sont-ils éligibles ?
+      * Pour les autres (SARL, SAS), il faut apporter la preuve que l’entreprise est fermée ou en sommeil ou qu’elles et ils n’en sont plus dirigeant·e·s.
+    title: Les candidat·e·s ayant une entreprise sont-ils éligibles ?
   - title: Comment déposer un dossier ?
     desc: >-
-      Pour postuler à la 7ème promotion EIG, les candidat(e)s sont invité(e)s à
+      Pour postuler à la 7ème promotion EIG, les candidat·e·s sont invité·e·s à
       déposer un dossier dans la plateforme Démarches simplifiées, à l’adresse :
 
 
       <https://www.demarches-simplifees.fr/commencer/aac-eig7>
   - title: Comment se déroule l'appel à candidatures ?
     desc: >-
-      La sélection bimestrielle des candidat(e)s s’opère en cinq étapes :
+      La sélection bimestrielle des candidat·e·s s’opère en cinq étapes :
 
 
       * Dépôt de dossier dans la plateforme Démarches Simplifiées
 
-      * Évaluation du dossier par des expert(e)s de la DINUM
+      * Évaluation du dossier par des expert·e·s de la DINUM
 
 
       Si la candidature est présélectionnée :
@@ -115,7 +115,7 @@ questions:
 
       Si la candidature est sélectionnée :
 
-      * Intégration à un vivier d’entrepreneur(e)s susceptibles de se voir proposer une mission dans une administration partenaire.
+      * Intégration à un vivier d’entrepreneur·e·s susceptibles de se voir proposer une mission dans une administration partenaire.
 
 
       Si une mission correspond au profil et aux vœux exprimés :
@@ -154,7 +154,7 @@ questions:
     desc: >-
       À l’issue des entretiens, les deux critères d'évaluation des dossiers sont
       réévalués le cas échéant et complétés par trois autres critères, évalués
-      au regard des échanges avec la ou le candidat(e) :
+      au regard des échanges avec la ou le candidat·e :
 
       * Capacité d’adaptation
 
@@ -169,21 +169,21 @@ questions:
       La personne démontre une certaine curiosité pour les thèmes d’intérêt général dans le champ numérique (ouverture, redevabilité, accessibilité, etc.) et se montre vivement intéressée pour la thématique de politique publique dont relève le service numérique concerné.
 
 
-      Chaque critère est évalué par une note de 0 à 5. Les notes sont utilisées pour calculer une moyenne, accompagnée d’une appréciation, afin de départager les candidat(e)s auditionné(e)s.
-  - title: Qu'est-ce que le vivier de candidat(e)s ?
+      Chaque critère est évalué par une note de 0 à 5. Les notes sont utilisées pour calculer une moyenne, accompagnée d’une appréciation, afin de départager les candidat·e·s auditionné·e·s.
+  - title: Qu'est-ce que le vivier de candidat·e·s ?
     desc: >-
-      Au terme de chaque session bimestrielle de sélection, les candidat(e)s
-      intégré(e)s au vivier d’entrepreneur(e)s présélectionné(e)s qui auront
+      Au terme de chaque session bimestrielle de sélection, les candidat·e·s
+      intégré·e·s au vivier d’entrepreneur·e·s présélectionné·e·s qui auront
       exprimé le souhait que leur dossier soit conservé pourront se voir
       proposer de futures missions EIG en 2024.
 
 
-      La sélection n’a pas valeur de proposition d’embauche. Elle permet uniquement d’accéder, le cas échéant, à des entretiens sur mission, en fonction des projets lauréats de la 7ème promotion EIG et à concurrence de 30 EIG recruté(e)s en 2024.
+      La sélection n’a pas valeur de proposition d’embauche. Elle permet uniquement d’accéder, le cas échéant, à des entretiens sur mission, en fonction des projets lauréats de la 7ème promotion EIG et à concurrence de 30 EIG recruté·e·s en 2024.
   - title: Comment se déroule l'envoi en mission ?
     desc: Après acceptation de la proposition d’embauche de la DINUM et
-      contractualisation, les EIG lauréat(e) reçoivent une lettre de mission
-      pour être envoyé(e)s dans l’administration partenaire responsable du
-      service numérique pour lequel les EIG ont été recruté(e)s.
+      contractualisation, les EIG lauréat·e reçoivent une lettre de mission
+      pour être envoyé·e·s dans l’administration partenaire responsable du
+      service numérique pour lequel les EIG ont été recruté·e·s.
 contact: >-
   ## Bien préparer votre candidature
 

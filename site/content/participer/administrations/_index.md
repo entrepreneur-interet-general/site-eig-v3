@@ -88,7 +88,7 @@ criteria:
     - num: "6"
       name: Autonomie et accès aux ressources
       desc: "Aucune barrière technique, hiérarchique ou juridique n'est à lever pour
-        impliquer les expert(e)s métiers et les usagers dans la création de
+        impliquer les expert·e·s métiers et les usagers dans la création de
         valeur. "
     - num: "7"
       name: Soutien aux politiques prioritaires

@@ -43,7 +43,7 @@ questions:
 
       Ces profils possèdent une compréhension approfondie des technologies et de leurs enjeux (souveraineté, sécurité, accessibilité, etc.). Leur expérience de direction d’équipes techniques orientées produit leur permet de résoudre des problèmes complexes et de suivre des indicateurs de performance.
   - desc: >-
-      Pour postuler à la 7ème promotion EIG, les administrations sont invité(e)s
+      Pour postuler à la 7ème promotion EIG, les administrations sont invité·e·s
       à déposer un dossier dans la plateforme Démarches simplifiées, à l’adresse
       :
 
@@ -55,16 +55,16 @@ questions:
       La sélection bimestrielle des projets s’opère en quatre étapes :
 
       * Dépôt de dossier dans la plateforme Démarches Simplifiées
-      * Évaluation du dossier par des expert(e)s de la DINUM
+      * Évaluation du dossier par des expert·e·s de la DINUM
 
       Si le dossier est présélectionné :
 
       * Invitation à une soutenance en visioconférence
-      * Délibération du jury composé d’agent(e)s de la DINUM
+      * Délibération du jury composé d’agent·e·s de la DINUM
   - title: Quel est le calendrier de l'appel à projets ?
     desc: >-
       L'appel à projets pour la 7ème promotion du promotion du programme
-      Entrepreneur(e)s d’intérêt général est ouvert de janvier à décembre 2024. 
+      Entrepreneur·e·s d’intérêt général est ouvert de janvier à décembre 2024. 
 
 
       Un jury de sélection se tiendra au moins une fois par mois, tout au long de l’année, pour évaluer les dossiers déposés dans Démarches Simplifiées
@@ -77,7 +77,7 @@ questions:
 
       * Administration : entité opérationnelle, département d’affectation, lieu de travail
 
-      * Contacts : identité et coordonnée d’un(e) sponsor et d’un point de contact
+      * Contacts : identité et coordonnée d’un·e sponsor et d’un point de contact
 
       * Vœux : choix par profil proposé, missions pressenties
 
@@ -101,16 +101,16 @@ questions:
 
       * Poids et qualité du sponsoring : Le projet bénéficie d'un sponsoring élevé, consistant, facilitant, avec une excellente compréhension du pilotage collaboratif.
 
-      * Autonomie et accès aux ressources : Aucune barrière technique, hiérarchique ou juridique n'est à lever pour impliquer les expert(e)s métiers et les usagers dans la création de valeur.
+      * Autonomie et accès aux ressources : Aucune barrière technique, hiérarchique ou juridique n'est à lever pour impliquer les expert·e·s métiers et les usagers dans la création de valeur.
 
       * Soutien aux politiques prioritaires : Le service numérique constitue le levier majeur de déploiement d'une politique prioritaire du gouvernement. Sa réussite est essentielle au regard des enjeux.
 
       * Feuille de route stratégique : La feuille de route à moyen terme est élaborée avec des orientations réfléchies et des priorités solidement soutenues. Elle dessine une trajectoire apte à faire croître la valeur.
 
-      * Ambition entrepreneuriale : Le besoin d'EIG reflète une volonté de passer un cap significatif. La mission pressentie est susceptible de séduire des entrepreneur(e)s aguerri(e)s.
+      * Ambition entrepreneuriale : Le besoin d'EIG reflète une volonté de passer un cap significatif. La mission pressentie est susceptible de séduire des entrepreneur·e·s aguerri·e·s.
 
 
-      À l’issue de la soutenance, ces critères sont réévalués au regard des échanges entre l’administration candidate et le jury composé d’agent(e)s de la DINUM.
+      À l’issue de la soutenance, ces critères sont réévalués au regard des échanges entre l’administration candidate et le jury composé d’agent·e·s de la DINUM.
   - title: Comment se déroule le recrutement d'EIG ?
     desc: >-
       Si le projet est lauréat, l’administration bénéficie d’un engagement de
@@ -118,9 +118,9 @@ questions:
 
       * Signature d’une convention de partenariat entre la DINUM et l’administration lauréate
 
-      * Recherche de profils et présentation de candidatures présélectionné(e)s dans le vivier des EIG
+      * Recherche de profils et présentation de candidatures présélectionné·e·s dans le vivier des EIG
 
-      * Entretiens conjoints de la DINUM et de l’administration partenaire avec des candidat(e)s
+      * Entretiens conjoints de la DINUM et de l’administration partenaire avec des candidat·e·s
 contact: >-
   ## M﻿ieux vous accompagner
 
@@ -128,7 +128,7 @@ contact: >-
   Vous n’avez pas trouvé de réponse à votre question ?
 
 
-  Vous souhaitez être accompagné(e) en amont de l'appel à projets ?
+  Vous souhaitez être accompagné·e en amont de l'appel à projets ?
 
 
   * Pour toute question, n'hésitez pas à contacter l'[équipe du programme](mailto:eig@beta.gouv.fr).
